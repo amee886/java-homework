@@ -43,9 +43,9 @@ public class Task11{
 
         String encoded = encode(text);
 
-        System.out.println("" + encoded);
+        System.out.println("После кодирования: " + encoded);
 
-        System.out.println("" + decode(encoded));
+        System.out.println("После декодирования: " + decode(encoded));
 
         scanner.close();
     }
